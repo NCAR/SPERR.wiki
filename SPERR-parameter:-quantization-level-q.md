@@ -1,0 +1,1 @@
+Quantization level `q` is an input parameter that is required in SPERR's _PWE-bounded_ compression mode. 
