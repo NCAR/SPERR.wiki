@@ -14,9 +14,11 @@ and specifies which ones are required:
 
 Using one variable (./test_data/wmag128.float) as an example, one can use the following command
 to examine what the compression quality is using 4 BPP:
-```
+
+```bash
 ./bin/probe_3d --dims 128 128 128 --bpp 4.0 ../test_data/wmag128.float
 ```
+
 which will produce output that contains the compression time and error statistics:
 
 [[images/probe_3d_output.png]] .
@@ -35,14 +37,14 @@ and specifies which ones are required:
 A very immediate objective of using `probe_3d` in PWE-bounded mode is to find a good
 [quantization level `q`](https://github.com/shaomeng/SPERR/wiki/SPERR-parameter:-quantization-level-q)
 given the variable and error tolerance.
-Here "good" often means the lowest average BPP, and can also means a combination of low BPP and
+Here "good" often means the lowest average BPP, and can also mean a combination between low BPP and
 low average error, as the example below shows.
 When `q` is not specified, the program picks a value to start with, and the user makes adjustments
 until the best `q` is found.
 Using one variable (./test_data/wmag128.float) as an example, one can use the following command
 to test how much compression is achieved with a PWE 0.1:
 
-```
+```bash
 ./bin/probe_3d --dims 128 128 128 -t 0.1 ../test_data/wmag128.float
 ```
 
@@ -58,4 +60,22 @@ In this example, there are ~28% data points needed correction, and the correctio
 As explained [here](https://github.com/shaomeng/SPERR/wiki/SPERR-parameter:-quantization-level-q),
 quantization level `q` controls the balance between storage allocated to regular SPECK coding and
 outlier coding, and the lowest average BPP is most likely achieved when there are are only
-1% to 3% data points need to be corrected.
+1% to 3% data points need to be corrected (outliers).
+So at this point, the users would want to test other `q` values that are smaller
+than the current value, `q=-2`.
+
+Test results with a few different `q` values are summarized in the table below.
+
+Q value | Pct of Outliers |Maximum PWE|Average BPP | PSNR
+--------|-----------------|-----------|------------|-----
+-2      | 27.96           | 1.0e-1    | 6.68       | 77.95
+-3      | 2.54            | 1.0e-1    | 6.31       | 79.61
+-4      | 0.00            | 1.0e-1    | 7.11       | 85.33
+
+The results show that compared to the initial value `q=-2`, a smaller value `q=-3`
+uses less storage overall (`BPP=6.31` vs. `BPP=6.68`) and introduces less overall
+error (`PSNR=79.61` vs. `PSNR=77.95`), so `q=-3` is a clear winner.
+An even smaller value, `q=-4`, will increase the overall storage cost to
+`BPP=7.11`, but at the same time, it further reduces the overall error to
+`PSNR=85.33`.
+Should one use `q=-3` or `q=-4`? It's application-dependent at this point. 
