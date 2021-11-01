@@ -1,1 +1,1 @@
-Scientific data compression with SPERR
+Lossy Scientific data compression with SPERR
