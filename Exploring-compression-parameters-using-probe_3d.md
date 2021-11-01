@@ -12,7 +12,7 @@ and specifies which ones are required:
 
 [[images/probe_3d_help.png]] .
 
-Using one variable (./test_data/wmag128.float) as an example, one can use the following command
+Using one variable (`./test_data/wmag128.float`) as an example, one can use the following command
 to examine what the compression quality is using 4 BPP:
 
 ```bash
@@ -41,8 +41,8 @@ Here "good" often means the lowest average BPP, and can also mean a combination 
 low average error, as the example below shows.
 When `q` is not specified, the program picks a value to start with, and the user makes adjustments
 until the best `q` is found.
-Using one variable (./test_data/wmag128.float) as an example, one can use the following command
-to test how much compression is achieved with a PWE 0.1:
+Using one variable (`./test_data/wmag128.float`) as an example, one can use the following command
+to test how much compression is achieved with an error tolerance `t=0.1`:
 
 ```bash
 ./bin/probe_3d --dims 128 128 128 -t 0.1 ../test_data/wmag128.float
@@ -66,11 +66,11 @@ than the current value, `q=-2`.
 
 Test results with a few different `q` values are summarized in the table below.
 
-Q value | Pct of Outliers |Maximum PWE|Average BPP | PSNR
---------|-----------------|-----------|------------|-----
--2      | 27.96           | 1.0e-1    | 6.68       | 77.95
--3      | 2.54            | 1.0e-1    | 6.31       | 79.61
--4      | 0.00            | 1.0e-1    | 7.11       | 85.33
+Q value | Pct of Outliers |Maximum PWE|Average BPP | PSNR | RMSE
+--------|-----------------|-----------|------------|------|-----
+-2      | 27.96           | 1.0e-1    | 6.68       | 77.95| 4.83e-2
+-3      | 2.54            | 1.0e-1    | 6.31       | 79.61| 3.99e-2
+-4      | 0.00            | 1.0e-1    | 7.11       | 85.33| 2.06e-2
 
 The results show that compared to the initial value `q=-2`, a smaller value `q=-3`
 uses less storage overall (`BPP=6.31` vs. `BPP=6.68`) and introduces less overall
@@ -78,4 +78,4 @@ error (`PSNR=79.61` vs. `PSNR=77.95`), so `q=-3` is a clear winner.
 An even smaller value, `q=-4`, will increase the overall storage cost to
 `BPP=7.11`, but at the same time, it further reduces the overall error to
 `PSNR=85.33`.
-Should one use `q=-3` or `q=-4`? It's application-dependent at this point. 
+Should one use `q=-3` or `q=-4`? It's application-dependent at this point.
