@@ -7,10 +7,10 @@ using `probe_3d`, and then use them in the compression program `compressor_3d`.
 
 ## Size-bounded Mode
 
-In its size-bounded mode, `probe_3d` has the following help page, which explains each parameter 
+In its size-bounded mode, `probe_3d` has the following help page, which explains each parameter
 and specifies which ones are required:
 
-[[https://github.com/shaomeng/SPERR/blob/pages/images/probe_3d_help.png]] .
+[[images/probe_3d_help.png]] .
 
 Using one variable (./test_data/wmag128.float) as an example, one can use the following command
 to examine what the compression quality is using 4 BPP:
@@ -21,13 +21,13 @@ which will produce output that contains the compression time and error statistic
 
 [[https://github.com/shaomeng/SPERR/blob/pages/images/probe_3d_output.png]] .
 
-At this point, the user can choose to test another BPP value, 
+At this point, the user can choose to test another BPP value,
 write out the reconstruction with the current settings, or quit the program,
 as the prompt suggests.
 
 ## PWE-bounded Mode
 
-In its PWE-bounded mode, `probe_3d` has the following help page, which explains each parameter 
+In its PWE-bounded mode, `probe_3d` has the following help page, which explains each parameter
 and specifies which ones are required:
 
 [[https://github.com/shaomeng/SPERR/blob/pages/images/probe_3d_help2.png]] .
@@ -38,9 +38,9 @@ given the variable and error tolerance.
 Here "good" often means the lowest average BPP, and can also means a combination of low BPP and
 low average error, as the example below shows.
 When `q` is not specified, the program picks a value to start with, and the user makes adjustments
-until the best `q` is found. 
+until the best `q` is found.
 Using one variable (./test_data/wmag128.float) as an example, one can use the following command
-to test how much compression is achieved with a PWE 0.1: 
+to test how much compression is achieved with a PWE 0.1:
 
 ```
 ./bin/probe_3d --dims 128 128 128 -t 0.1 ../test_data/wmag128.float
@@ -50,12 +50,12 @@ which produces output:
 
 [[https://github.com/shaomeng/SPERR/blob/pages/images/probe_3d_q1.png]] .
 
-Note that besides usual error statistics and time, it also contains statistics about *outliers*, 
+Note that besides usual error statistics and time, it also contains statistics about *outliers*,
 which are data points that need to be corrected to be within the error tolerance of 0.1.
 In this example, there are ~28% data points needed correction, and the correction bitstream takes
 ~25.8% of all storage.
 
 As explained [here](https://github.com/shaomeng/SPERR/wiki/SPERR-parameter:-quantization-level-q),
-quantization level `q` controls the balance between storage allocated to regular SPECK coding and 
-outlier coding, and the lowest average BPP is most likely achieved when there are are only 
-1% to 3% data points need to be corrected. 
+quantization level `q` controls the balance between storage allocated to regular SPECK coding and
+outlier coding, and the lowest average BPP is most likely achieved when there are are only
+1% to 3% data points need to be corrected.
