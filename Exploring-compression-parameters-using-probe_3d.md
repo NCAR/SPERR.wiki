@@ -19,7 +19,7 @@ to examine what the compression quality is using 4 BPP:
 ```
 which will produce output that contains the compression time and error statistics:
 
-[[https://github.com/shaomeng/SPERR/blob/pages/images/probe_3d_output.png]] .
+[[images/probe_3d_output.png]] .
 
 At this point, the user can choose to test another BPP value,
 write out the reconstruction with the current settings, or quit the program,
@@ -30,7 +30,7 @@ as the prompt suggests.
 In its PWE-bounded mode, `probe_3d` has the following help page, which explains each parameter
 and specifies which ones are required:
 
-[[https://github.com/shaomeng/SPERR/blob/pages/images/probe_3d_help2.png]] .
+[[images/probe_3d_help2.png]] .
 
 A very immediate objective of using `probe_3d` in PWE-bounded mode is to find a good
 [quantization level `q`](https://github.com/shaomeng/SPERR/wiki/SPERR-parameter:-quantization-level-q)
@@ -48,7 +48,7 @@ to test how much compression is achieved with a PWE 0.1:
 
 which produces output:
 
-[[https://github.com/shaomeng/SPERR/blob/pages/images/probe_3d_q1.png]] .
+[[images/probe_3d_q1.png]] .
 
 Note that besides usual error statistics and time, it also contains statistics about *outliers*,
 which are data points that need to be corrected to be within the error tolerance of 0.1.
