@@ -1,0 +1,1 @@
+SPERR strongly discourages the use of raw pointers in its code base. 
