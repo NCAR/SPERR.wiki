@@ -1,5 +1,3 @@
-## Naming and Signature of Memory Access Methods
-
 The page concerns C++ methods that handle big chunks of memory, and by
 big here it means dynamically allocated memory.
 The goal of specified name patterns is to improve clarity---a user can simply
