@@ -1,15 +1,15 @@
 ## Basic Steps
 
 SPERR is written in C++ and uses CMake to configure. 
-On a system with a modern C++ compiler that supports C++ 17 standard (GCC>=8.0, Clang>=5.0, VS>=2017, ICC>=19.0, etc.), 
+On a system with a modern C++ compiler that supports C++17 standard (GCC>=8.0, Clang>=5.0, VS>=2017, ICC>=19.0, etc.), 
 the configuration and build steps look like
 ```bash
 cmake /path/to/the/source/directory
 make -j 4
 make test
 ```
-The build system should also have internet access, as CMake needs to download [Google Test](https://github.com/google/googletest) 
-to compile the unit tests.
+The build system should also have internet access, as CMake needs to download [Google Test](https://github.com/google/googletest)
+to compile the unit tests, [CLI11](https://github.com/CLIUtils/CLI11) to parse command line options, and [ZSTD](https://facebook.github.io/zstd/) to provide an extra layer of compression.
 A successful build will indicate `100% tests passed` in the `make test` step. 
 
 ## Size-Bounded or PWE-Bounded
