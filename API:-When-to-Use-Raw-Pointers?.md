@@ -16,7 +16,7 @@ at on a case-by-case basis
     (This isn't really a good example because we should look into using `fstream`s provided by C++.
 3. When doing type punning stuff.
   - Example: when SPERR puts 8 bytes representing a `double` to an arbitrary position in an output stream.
-  - Example: when SPERR reads in a file from disk as `uint8_t`, and treats it as `double` or `float` values.
+  - Example: when SPERR reads in a file from disk as `uint8_t`s, and treats the stream as `double` or `float` values.
 4. When SPERR borrows code from other open-source projects and it's hard to 
    convert it away from raw pointers.
   - Example: SPERR uses wavelet transform code from QccPack, which is written using raw pointers,
