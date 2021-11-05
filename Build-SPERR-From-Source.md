@@ -8,8 +8,10 @@ cmake /path/to/the/source/directory
 make -j 4
 make test
 ```
-The build system should also have internet access, as CMake needs to download [Google Test](https://github.com/google/googletest)
-to compile the unit tests, [CLI11](https://github.com/CLIUtils/CLI11) to parse command line options, and [ZSTD](https://facebook.github.io/zstd/) to provide an extra layer of compression.
+The build system should also have internet access, as CMake needs to download and build a few dependencies:
+- [Google Test](https://github.com/google/googletest) to compile the unit tests, 
+- [CLI11](https://github.com/CLIUtils/CLI11) to parse command line options, and 
+- [ZSTD](https://facebook.github.io/zstd/) to provide an extra layer of compression.
 A successful build will indicate `100% tests passed` in the `make test` step. 
 
 ## Size-Bounded or PWE-Bounded
