@@ -39,4 +39,5 @@ There are a few other useful build configurations which can be toggled on or off
 which provides a further size reduction of ~5% without obvious performance hit.
 Default: OFF.
 2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. Default: On. 
+3. `CMAKE_INSTALL_PREFIX`: where to install the SPERR library as well as its utility programs after build.
  
