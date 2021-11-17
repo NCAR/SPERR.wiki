@@ -47,8 +47,8 @@ This code has seen successful compilations using GCC and Clang on multiple platf
 However, the author has not discovered a completely successful compilation using compilers other than GCC and Clang. 
 These attempts are documented here.
 
-Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | GoogleTest | Notes
------|-----|--------|--------------------|---------------------|------------|-----
+Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | Notes
+-----|-----|--------|--------------------|---------------------|-------------|-----
 **Clang** | 12.0 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
