@@ -6,7 +6,7 @@ the configuration and build steps look like
 ```bash
 cmake /path/to/the/source/directory
 make -j 4
-ctest --test-dir test_scripts/ # run a set of unit tests
+ctest --test-dir test_scripts/ # runs a set of unit tests
 make install                   # installs static libraries
 ```
 The build system should also have internet access, as CMake needs to download and build a few dependencies:
