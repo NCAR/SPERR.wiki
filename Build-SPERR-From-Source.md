@@ -44,7 +44,7 @@ Default: OFF.
 ## Compilation Tests
 
 This code has seen successful compilations using GCC and Clang on multiple platforms.
-However, the author has not discovered a completely successful compilation using compilers other than GCC and Clang. 
+However, the author has only seen limited success compiling with other compilers.
 These attempts are documented here.
 
 Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | Notes
@@ -55,9 +55,10 @@ Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | N
 **GCC** | 11.2 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 11.1 | CentOS 7 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**Intel oneAPI** | 2021.4 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Intel oneAPI** | 2021.2 | CentOS 7  | :heavy_check_mark: | :heavy_check_mark: | :x: | Fails to compile GoogleTest on multiple files.
-**Intel Classic** | 19.1.1 | CentOS 7 | :x: | N/A | N/A | It uses system `libstdc++` (4.8.5), which fails at compile time. Another machine with newer system std libs might fix the problem??
-**Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | N/A | It uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code. Another machine with newer system std libs might fix the problem??
+**Intel Classic** | 19.1.1 | CentOS 7 | :x: | N/A | N/A | It uses system `libstdc++` (4.8.5), which fails at compile time. Another machine with newer system std libs will likely fix the problem.
+**Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | N/A | It uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code. Another machine with newer system std libs will likely fix the problem.
 
 
 Note: The following C++ program prints out the C++ version that the current compilation supports.
