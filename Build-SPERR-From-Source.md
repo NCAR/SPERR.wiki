@@ -41,17 +41,23 @@ Default: OFF.
 2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. Default: On. 
 3. `CMAKE_INSTALL_PREFIX`: where to install the SPERR library as well as its utility programs after build.
 
-## Compilers Other Than GCC and Clang
+## Compilation Tests
 
-The author has attempted compiling the code using compilers other than GCC and Clang, but has not discovered a 
-completely successful one yet. 
+This code has seen successful compilations using GCC and Clang on multiple platforms.
+However, the author has not discovered a completely successful compilation using compilers other than GCC and Clang. 
 These attempts are documented here.
 
-Name   | Version | SPERR Core Library | SPERR CLI Utilities | GoogleTest | Notes
--------|---------|--------------------|---------------------|------------|-----
-**Intel oneAPI**  | 2021.2  | :heavy_check_mark: | :heavy_check_mark: | :x: | Fails to compile GoogleTest on multiple files.
-**Intel Classic** | 19.1.1 | :x: | :x: | N/A | Intel classic compiler uses system `libstdc++` (4.8.5), which fails at compile time.
-**Nvidia** | 21.9 | :heavy_check_mark: | :x: | N/A | Nvidia compiler uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code.
+Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | GoogleTest | Notes
+-----|-----|--------|--------------------|---------------------|------------|-----
+**Clang** | 12.0 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**GCC** | 11.2 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**GCC** | 11.1 | CentOS 7 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**Intel oneAPI** | 2021.2 | CentOS 7  | :heavy_check_mark: | :heavy_check_mark: | :x: | Fails to compile GoogleTest on multiple files.
+**Intel Classic** | 19.1.1 | CentOS 7 | :x: | :x: | N/A | Intel classic compiler uses system `libstdc++` (4.8.5), which fails at compile time.
+**Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | N/A | Nvidia compiler uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code.
 
 
 Note: The following C++ program prints out the C++ version that the current compilation supports.
