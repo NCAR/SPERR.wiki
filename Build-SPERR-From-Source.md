@@ -58,7 +58,7 @@ Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | N
 **GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Cray** | 11.0 | SLES 15 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Need to turn on `FORCE_OLD_GTEST` in compilation.
 **Intel oneAPI** | 2021.4 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-**Intel oneAPI** | 2021.2 | CentOS 7  | :heavy_check_mark: | :heavy_check_mark: | :x: | Fails to compile GoogleTest on multiple files.
+**Intel oneAPI** | 2021.2 | CentOS 7  | :heavy_check_mark: | :heavy_check_mark: | :x: | GoogleTest forces unrecognized linker options treated as errors.
 **Intel Classic** | 19.1.1 | CentOS 7 | :x: | N/A | N/A | It uses system `libstdc++` (4.8.5), which fails at compile time. Another machine with newer system std libs will likely fix the problem.
 **Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | N/A | It uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code. Another machine with newer system std libs will likely fix the problem.
 
