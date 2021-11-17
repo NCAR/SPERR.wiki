@@ -37,9 +37,12 @@ There are a few other useful build configurations which can be toggled on or off
 
 1. `USE_ZSTD`: the output bitstream of SPERR can optionally further go through one step of lossless compression, 
 which provides a further size reduction of ~5% without obvious performance hit.
-Default: OFF.
-2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. Default: On. 
+**Default: OFF**.
+2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. **Default: ON**. 
+2. `BUILD_CLI_UTILITIES`: to build a set of unit tests or not. **Default: ON**. 
 3. `CMAKE_INSTALL_PREFIX`: where to install the SPERR library as well as its utility programs after build.
+3. `FORCE_LATEST_GTEST`: when building unit tests, whether to force using the latest Google Test framework. 
+**Default: OFF**. (When off, it only uses the latest GoogleTest when the compiler is GCC.)
 
 ## Compilation Tests
 
@@ -49,8 +52,8 @@ These attempts are documented here.
 
 Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | Notes
 -----|-----|--------|--------------------|---------------------|-------------|-----
-**Clang** | 12.0 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-**Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**LLVM Clang** | 12.0 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Not Apple Clang
+**LLVM Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 10.1.0 | SLES 12 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | SLES: SUSE Linux Enterprise Server
 **GCC** | 11.2 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -59,8 +62,8 @@ Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | N
 **Cray** | 11.0 | SLES 15 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Intel oneAPI** | 2021.4 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Intel oneAPI** | 2021.2 | CentOS 7  | :heavy_check_mark: | :heavy_check_mark: | :x: | GoogleTest forces unrecognized linker options treated as errors.
-**Intel Classic** | 19.1.1 | CentOS 7 | :x: | N/A | N/A | It uses system `libstdc++` (4.8.5), which fails at compile time. Another machine with newer system std libs will likely fix the problem.
-**Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | N/A | It uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code. Another machine with newer system std libs will likely fix the problem.
+**Intel Classic** | 19.1.1 | CentOS 7 | :x: | N/A | N/A | It uses system `libstdc++` (4.8.5), which fails at compile time. Another machine with newer `libstdc++` will likely fix the problem.
+**Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | :x: | It uses system `libstdc++` (4.8.5), which has link time errors. Another machine with newer `libstdc++` will likely fix the problem.
 
 
 Note: The following C++ program prints out the C++ version that the current compilation supports.
