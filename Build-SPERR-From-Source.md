@@ -1,7 +1,7 @@
 ## Basic Steps
 
 SPERR is written in C++ and uses CMake to configure. 
-On a system with a modern C++ compiler that supports C++17 standard (GCC>=8.0, Clang>=5.0, VS>=2017, ICC>=19.0, etc.), 
+On a system with a modern C++ compiler that supports C++17 standard (GCC>=8.0 and Clang>=5.0), 
 the configuration and build steps look like
 ```bash
 cmake /path/to/the/source/directory
@@ -40,4 +40,28 @@ which provides a further size reduction of ~5% without obvious performance hit.
 Default: OFF.
 2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. Default: On. 
 3. `CMAKE_INSTALL_PREFIX`: where to install the SPERR library as well as its utility programs after build.
+
+## Compilers Other Than GCC and Clang
+
+The author has attempted compiling the code using compilers other than GCC and Clang, but has not discovered a 
+completely successful one yet. 
+These attempts are documented here.
+
+Name   | Version | SPERR Core Library | SPERR CLI Utilities | GoogleTest | Notes
+-------|---------|--------------------|---------------------|------------|-----
+**Intel oneAPI**  | 2021.2  | :heavy_check_mark: | :heavy_check_mark: | :x: | Fails to compile GoogleTest on multiple files.
+**Intel Classic** | 19.1.1 | :x: | :x: | N/A | Intel classic compiler uses system `libstdc++` (4.8.5), which fails at compile time.
+**Nvidia** | 21.9 | :heavy_check_mark: | :x: | N/A | Nvidia compiler uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code.
+
+
+Note: The following C++ program prints out the C++ version that the current compilation supports.
+```c++
+#include <iostream>
+
+int main()
+{
+  std::cout << __cplusplus << std::endl;
+  // Definition can be found: https://en.cppreference.com/w/cpp/preprocessor/replace
+}
+```
  
