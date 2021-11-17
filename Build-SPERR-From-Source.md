@@ -56,8 +56,8 @@ Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | GoogleTest | N
 **GCC** | 11.1 | CentOS 7 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Intel oneAPI** | 2021.2 | CentOS 7  | :heavy_check_mark: | :heavy_check_mark: | :x: | Fails to compile GoogleTest on multiple files.
-**Intel Classic** | 19.1.1 | CentOS 7 | :x: | :x: | N/A | Intel classic compiler uses system `libstdc++` (4.8.5), which fails at compile time.
-**Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | N/A | Nvidia compiler uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code.
+**Intel Classic** | 19.1.1 | CentOS 7 | :x: | :x: | N/A | It uses system `libstdc++` (4.8.5), which fails at compile time.
+**Nvidia** | 21.9 | CentOS 7 | :heavy_check_mark: | :x: | N/A | It uses system `libstdc++` (4.8.5), which has trouble linking `CLI11` code.
 
 
 Note: The following C++ program prints out the C++ version that the current compilation supports.
