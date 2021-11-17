@@ -54,7 +54,7 @@ Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | N
 -----|-----|--------|--------------------|---------------------|-------------|-----
 **LLVM Clang** | 12.0 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Not Apple Clang
 **LLVM Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-**GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Novel architecture: armv7l
 **GCC** | 10.1.0 | SLES 12 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | SLES: SUSE Linux Enterprise Server
 **GCC** | 11.2 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 11.1 | CentOS 7 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
