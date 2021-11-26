@@ -38,11 +38,13 @@ There are a few other useful build configurations which can be toggled on or off
 1. `USE_ZSTD`: the output bitstream of SPERR can optionally further go through one step of lossless compression, 
 which provides a further size reduction of ~5% without obvious performance hit.
 **Default: OFF**.
-2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. **Default: ON**. 
+2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. **Default: ON**.
+    - The unit test framework, GoogleTest, can be tricky to compile with certain compiler/standard library combinations. 
+      Disable `BUILD_UNIT_TESTS` if needed.
 2. `BUILD_CLI_UTILITIES`: to build a set of unit tests or not. **Default: ON**. 
 3. `CMAKE_INSTALL_PREFIX`: where to install the SPERR library as well as its utility programs after build.
-3. `FORCE_LATEST_GTEST`: when building unit tests, whether to force using the latest Google Test framework. 
-**Default: OFF**. (When off, it only uses the latest GoogleTest when the compiler is GCC.)
+3. `FORCE_LATEST_GTEST`: when building unit tests, whether to force using the latest Google Test framework. **Default: OFF**. 
+    - When off, SPERR only uses the latest GoogleTest when the compiler is GCC.
 
 ## Compilation Tests
 
@@ -52,13 +54,12 @@ These attempts are documented here.
 
 Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | Notes
 -----|-----|--------|--------------------|---------------------|-------------|-----
-**LLVM Clang** | 12.0 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **LLVM Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Apple Clang** | 13.0 | macOS Big Sur | :x: | N/A | N/A | Incomplete OpenMP support. 
 **GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Novel architecture: armv7l
+**GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 11.2 | macOS Big Sur | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 11.1 | CentOS 7 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-**GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **GCC** | 10.1.0 | SLES 12 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | SLES: SUSE Linux Enterprise Server
 **Cray** | 11.0 | SLES 15 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Intel oneAPI** | 2021.4 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
