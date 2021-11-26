@@ -1,7 +1,7 @@
 ## Basic Steps
 
 SPERR is written in C++ and uses CMake to configure. 
-On a system with a modern C++ compiler that supports C++17 standard and OpenMP (GCC>=8.0 and Clang>=5.0), 
+On a system with a modern C++ compiler that supports C++17 standard and OpenMP (e.g., GCC>=8.0), 
 the configuration and build steps look like
 ```bash
 cmake /path/to/the/source/directory
@@ -55,7 +55,7 @@ These attempts are documented here.
 Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | Notes
 -----|-----|--------|--------------------|---------------------|-------------|-----
 **LLVM Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-**LLVM Clang** | 13.0 | macOS Monterey | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Need to turn on option `FORCE_LATEST_GTEST` for GoogleTest to compile well.
+**LLVM Clang** | 13.0 | macOS Monterey | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Need to turn on option `FORCE_LATEST_GTEST` for GoogleTest to compile.
 **Apple Clang** | 13.0 | macOS Big Sur | :x: | N/A | N/A | Incomplete OpenMP support. 
 **GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Novel architecture: armv7l
 **GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
