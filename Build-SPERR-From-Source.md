@@ -44,7 +44,7 @@ which provides a further size reduction of ~5% without obvious performance hit.
 2. `BUILD_CLI_UTILITIES`: to build a set of unit tests or not. **Default: ON**. 
 3. `CMAKE_INSTALL_PREFIX`: where to install the SPERR library as well as its utility programs after build.
 3. `FORCE_LATEST_GTEST`: when building unit tests, whether to force using the latest Google Test framework. **Default: OFF**. 
-    - When off, SPERR only uses the latest GoogleTest when the compiler is GCC.
+    - When off, SPERR only uses the latest GoogleTest when the compiler is GCC, and GoogleTest version `1.10.0` with other compilers.
 
 ## Compilation Tests
 
@@ -55,6 +55,7 @@ These attempts are documented here.
 Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | Notes
 -----|-----|--------|--------------------|---------------------|-------------|-----
 **LLVM Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+**LLVM Clang** | 13.0 | macOS Monterey | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Need to turn on option `FORCE_LATEST_GTEST` for GoogleTest to compile well.
 **Apple Clang** | 13.0 | macOS Big Sur | :x: | N/A | N/A | Incomplete OpenMP support. 
 **GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Novel architecture: armv7l
 **GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
