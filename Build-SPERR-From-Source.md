@@ -1,7 +1,7 @@
 ## Basic Steps
 
 SPERR is written in C++ and uses CMake to configure. 
-On a system with a modern C++ compiler that supports C++17 standard (GCC>=8.0 and Clang>=5.0), 
+On a system with a modern C++ compiler that supports C++17 standard and OpenMP (GCC>=8.0 and Clang>=5.0), 
 the configuration and build steps look like
 ```bash
 cmake /path/to/the/source/directory
@@ -48,7 +48,7 @@ which provides a further size reduction of ~5% without obvious performance hit.
 
 ## Compilation Tests
 
-This code has seen successful compilations using GCC and Clang on multiple platforms.
+This code has seen successful compilations using GCC on multiple platforms.
 However, the author has only seen limited success compiling with other compilers (Intel and Nvidia, etc.).
 These attempts are documented here.
 
