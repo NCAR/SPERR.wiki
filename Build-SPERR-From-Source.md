@@ -39,12 +39,13 @@ There are a few other useful build configurations which can be toggled on or off
 which provides a further size reduction of ~5% without obvious performance hit.
 **Default: OFF**.
 2. `BUILD_UNIT_TESTS`: to build a set of unit tests or not. **Default: ON**.
+3. `USE_OLDER_GTEST`: when building unit tests, whether to use an older version (`1.10.0`) of GoogleTest framework. **Default: OFF**.
     - The unit test framework, GoogleTest, can be tricky to compile with certain compiler/standard library combinations. 
-      Disable `BUILD_UNIT_TESTS` if needed.
+      Try using an older version of GoogleTest, or even disable it if needed.
 2. `BUILD_CLI_UTILITIES`: to build a set of unit tests or not. **Default: ON**. 
 3. `CMAKE_INSTALL_PREFIX`: where to install the SPERR library as well as its utility programs after build.
-3. `FORCE_LATEST_GTEST`: when building unit tests, whether to force using the latest Google Test framework. **Default: OFF**. 
-    - When off, SPERR only uses the latest GoogleTest when the compiler is GCC, and GoogleTest version `1.10.0` with other compilers.
+ 
+
 
 ## Compilation Tests
 
