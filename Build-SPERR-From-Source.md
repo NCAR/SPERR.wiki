@@ -56,7 +56,7 @@ These attempts are documented here.
 Name | Version  | OS | SPERR Core Library | SPERR CLI Utilities | Unit Tests | Notes
 -----|-----|--------|--------------------|---------------------|-------------|-----
 **LLVM Clang** | 12.0 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-**LLVM Clang** | 13.0 | macOS Monterey | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Need to turn on option `FORCE_LATEST_GTEST` for GoogleTest to compile.
+**LLVM Clang** | 13.0 | macOS Monterey | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 **Apple Clang** | 13.0 | macOS Big Sur | :x: | N/A | N/A | Incomplete OpenMP support. 
 **GCC** | 8.3 | Raspbian Buster | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Novel architecture: armv7l
 **GCC** | 9.3 | Ubuntu 20.04 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
