@@ -1,5 +1,5 @@
 ## SPERR Static Library
-If configured to generate a static library, a library named `libSPERR.a` will be
+If this project is configured to generate a static library, `libSPERR.a` will be
 produced, and `make install` will install it together with SPERR headers to
 the user-specified install directory.
 In this case, a project that uses SPERR will only need to
@@ -36,7 +36,7 @@ main.out: main.cpp ${SPERR_LIB} ${ZSTD_LIB}
 
 
 ## SPERR Dynamic Library
-If configured to generate a dynamic library, a library named `libSPERR.so` or
+If this project is configured to generate a dynamic library, `libSPERR.so` or
 `libSPERR.dylib` will be produced and installed at the user-specified location.
 In this case, a project that uses SPERR will need to
 1. include necessary SPERR headers, and
