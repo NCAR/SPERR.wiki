@@ -48,6 +48,9 @@ int sperr_decomp_3d(
     void** dst);          /* Output: buffer for the output 3D slice, allocated by this function. The caller needs to free it after using. */
 ```
 
+Note that [this page](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
+documents the memory model of SPERR output.
+
 ### Example Code
 This [example code](https://github.com/shaomeng/SPERR/blob/main/examples/C_API/2d_size.c)
 demonstrates the usage of 2D compression and decompression in fixed-size mode.
@@ -90,6 +93,9 @@ int sperr_decomp_3d(
     size_t* dimz,         /* Output: Z (slowest-varying) dimension */
     void** dst);          /* Output: buffer for the output 3D slice, allocated by this function. The caller needs to free it after using */
 ```
+
+Note that [this page](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
+documents the memory model of SPERR output.
 
 ### Example Code
 This [example code](https://github.com/shaomeng/SPERR/blob/main/examples/C_API/3d_size.c)
