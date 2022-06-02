@@ -1,6 +1,7 @@
 Welcome to the SPERR wiki!
 
-This wiki discusses a few topics that can be loosely grouped as follows:
+This wiki discusses a few topics that can be loosely grouped as follows.
+Then can be accessed from the right-side panel as well.
 
 ## Build And Contribute To The Project 
 - [Build SPERR From Source](https://github.com/shaomeng/SPERR/wiki/Build-SPERR-From-Source)
