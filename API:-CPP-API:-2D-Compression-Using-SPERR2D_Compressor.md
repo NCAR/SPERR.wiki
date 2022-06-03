@@ -2,7 +2,65 @@ When using the C++ API of SPERR, class `SPERR2D_Compressor` performs 2D compress
 A user should include header `SPERR2D_Compressor.h` to access it.
 
 ## Public Methods
-1. Copy input data from a raw pointer:
+:arrow_right: Copy input data from a raw pointer to `SPERR2D_Compressor`'s internal storage.
 ```C++
 template <typename T> auto copy_data(const T* p, size_t len, sperr::dims_type dims) -> RTNType;
 ```
+**Input:**
+- `p`: A raw pointer pointing at an array of `float`s or `double`s. It represents the input 2D slice.
+- `len`: The length of the input array.
+- `dims`: logical 2D dimension of the input array. Note that `dims[2]` must be 1 since the input is a 2D slice.
+
+**Return:**
+- Status of this operation.
+
+
+***
+
+:arrow_right: Take ownership of a buffer that contains 2D slice and put it in `SPERR2D_Compressor`'s internal storage.
+```C++
+auto take_data(std::vector<double>&& buf, sperr::dims_type dims) -> RTNType;
+```
+**Input:**
+- `p`: A rvalue reference of a `double` vector. It represents the input 2D slice.
+- `dims`: logical 2D dimension of the input array. Note that `dims[2]` must be 1 since the input is a 2D slice.
+
+**Return:**
+- Status of this operation.
+
+***
+
+:arrow_right: Specify pre-conditioning operations to take.
+```C++
+void toggle_conditioning(sperr::Conditioner::settings_type settings);
+```
+
+**Input:**
+- `settings`: the pre-conditioning operations to perform.
+
+***
+
+:arrow_right: Perform the actual compression work.
+```C++
+auto compress() -> RTNType;
+```
+**Return:**
+- Status of this operation.
+
+***
+
+:arrow_right: Provide a reference to the encoded bitstream.
+```C++
+auto view_encoded_bitstream() const -> const std::vector<uint8_t>&;
+```
+**Return:**
+- A reference to the encoded bitstream.
+
+***
+
+:arrow_right: Release the ownership of `SPERR2D_Compressor`'s internal storage of the encoded bitstream.
+```C++
+auto release_encoded_bitstream() -> std::vector<uint8_t>&&;
+```
+**Return:**
+- A rvalue reference to a vector that contains the encoded bitstream.
