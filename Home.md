@@ -12,8 +12,8 @@ Then can be accessed from the right-side panel as well.
 - [CLI: Exploring Compression Parameters Using probe_3d](https://github.com/shaomeng/SPERR/wiki/CLI:-Exploring-Compression-Parameters-Using-probe_3d)
 
 ## SPERR C++ API
-- [API: CPP API: Naming and Signature of Memory Access Methods](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods)
-- [API: CPP API: 2D Compression Using SPERR2D_Compressor](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-2D-Compression-Using-SPERR2D_Compressor)
+- [API: C++ API: Naming and Signature of Memory Access Methods](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods)
+- [API: C++ API: 2D Compression Using SPERR2D_Compressor](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-2D-Compression-Using-SPERR2D_Compressor)
 
 ## SPERR C API
 - [API: C API: Fixed Size Compression And Decompression](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Fixed-Size-Compression-And-Decompression)
