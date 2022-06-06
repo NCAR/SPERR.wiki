@@ -9,7 +9,7 @@ template <typename T> auto copy_data(const T* p, size_t len, sperr::dims_type di
 **Input:**
 - `p`: A raw pointer pointing at an array of `float`s or `double`s. It represents the input 2D slice.
 - `len`: Number of values in the input array.
-- `dims`: logical 2D dimension of the input array. Note that `dims[2]` must be 1 since the input is a 2D slice.
+- `dims`: Logical 2D dimension of the input array. Note that `dims[2]` must be 1 since the input is a 2D slice.
 
 **Return:**
 - Status of this operation.
