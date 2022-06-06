@@ -64,7 +64,8 @@ auto set_bpp(double bpp) -> RTNType;
 ```
 **Input:**
 - `bpp`: the target bit-per-pixel value to achieve.
-***Return:**
+
+**Return:**
 - Status of this operation
 
 ## Fixed-Error Mode Specific Methods
