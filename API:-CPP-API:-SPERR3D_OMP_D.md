@@ -38,3 +38,55 @@ auto decompress(const void* ptr) -> RTNType;
 
 **Return:**
 - Status of this operation.
+
+***
+
+:arrow_right: Provide dimension information of the data volume. 
+
+:warning: This information can be known after the `use_bitstream()` function call, i.e., there is no need to perform `decompress()` to retrieve the dimension information.
+```C++
+auto get_dims() const -> sperr::dims_type;
+```
+**Return:**
+- Dimensions of the volume to be decompressed.
+
+***
+
+:arrow_right: Release the ownership of the decompressed data volume which is held internally by `SPERR3D_OMP_D`.
+```C++
+auto release_data() -> std::vector<double>&&;
+```
+**Return:**
+- A rvalue reference (which represents ownership) of the decompressed volume.
+
+***
+
+:arrow_right: Provide a reference to the decompressed data volume which is held internally by `SPERR3D_OMP_D`.
+```C++
+auto view_data() const -> const std::vector<double>&;
+```
+**Return:**
+- A const reference to the internal decompressed data volume.
+
+***
+
+:arrow_right: Provide a copy of the decompressed data in `float` or `double` format.
+```C++
+template <typename T> auto get_data() const -> std::vector<T>;
+```
+**Return:**
+- An array that contains the decompressed data volume.
+
+## Fixed-Size Mode Specific Methods
+
+:arrow_right: Specify a bit-per-pixel to decompress using only a portion of the bitstream.
+For example, if the bitstream was produced using a bit-per-pixel value of 8.0 BPP, then you can
+specify to decode using only half of the encoded bits, i.e., 4.0 BPP. This usage is pretty rare though.
+```C++
+auto set_bpp(double bpp) -> RTNType;
+```
+**Input:**
+- `bpp`: the target bit-per-pixel value to use for a partial decompression.
+
+**Return:**
+- Status of this operation.
