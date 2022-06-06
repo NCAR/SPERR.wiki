@@ -44,6 +44,15 @@ auto get_encoded_bitstream() const -> std::vector<uint8_t>;
 **Return:**
 - The encoded bitstream after compression.
 
+***
+
+:arrow_right: Specify the number of OpenMP threads to use
+```C++
+void set_num_threads(size_t n);
+```
+**Input:**
+- `n`: The number of OpenMP threads to use for compression.
+
 ## Fixed-Size Mode Specific Methods
 
 :arrow_right: Set the target bit-per-pixel value to achieve. 
