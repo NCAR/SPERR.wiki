@@ -3,7 +3,7 @@ C++ class `SPERR3D_OMP_C` is responsible for performing 3D compression for *most
 (Each chunk is compressed using a `SPERR3D_Compressor` instance, so `SPERR3D_Compressor` is really an intermediate object that should not be used by users directly.)
 
 ## Public Methods
-➡️ Copy input data from a raw pointer to `SPERR3D_OMP_C`'s internal storage.
+:arrow_right: Copy input data from a raw pointer to `SPERR3D_OMP_C`'s internal storage.
 ```C++
 template <typename T> auto copy_data(const T* ptr, size_t len, sperr::dims_type vol_dims, sperr::dims_type chunk_dims) -> RTNType;
 ```
@@ -19,7 +19,7 @@ that have close but not exact chunk dimensions.
 
 ***
 
-➡️ Specify pre-conditioning operations to take.
+:arrow_right: Specify pre-conditioning operations to take.
 ```C++
 void toggle_conditioning(sperr::Conditioner::settings_type settings);
 ```
@@ -28,7 +28,7 @@ void toggle_conditioning(sperr::Conditioner::settings_type settings);
 
 ***
 
-➡️  Perform the actual compression work.
+:arrow_right: Perform the actual compression work.
 ```C++
 auto compress() -> RTNType;
 ```
@@ -37,7 +37,7 @@ auto compress() -> RTNType;
 
 ***
 
-➡️ Provide a copy of the encoded bitstream to the caller.
+:arrow_right: Provide a copy of the encoded bitstream to the caller.
 ```C++
 auto get_encoded_bitstream() const -> std::vector<uint8_t>;
 ```
@@ -46,9 +46,9 @@ auto get_encoded_bitstream() const -> std::vector<uint8_t>;
 
 ## Fixed-Size Mode Specific Methods
 
-➡️ Set the target bit-per-pixel value to achieve. 
+:arrow_right: Set the target bit-per-pixel value to achieve. 
 
-⚠️ Note that this function should be called after `copy_data()`, 
+:warning: Note that this function should be called after `copy_data()`, 
 i.e., when `SPERR3D_OMP_C` has already known how many values are there in the volume!
 ```C++
 auto set_bpp(double bpp) -> RTNType;
@@ -77,7 +77,7 @@ void set_tolerance(double tol);
 - `tol`: The maximum point-wise error value to honor. If `tol` is zero or a negative value, 
 then the compressor will not attempt to perform any outlier correction.
 
-➡️ Provide statistics (number and bytes) on outlier correction.
+:arrow_right: Provide statistics (number and bytes) on outlier correction.
 ```C++
 auto get_outlier_stats() const -> std::pair<size_t, size_t>;
 ```
