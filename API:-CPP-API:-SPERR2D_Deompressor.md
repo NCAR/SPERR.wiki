@@ -1,7 +1,7 @@
 Class `SPERR2D_Decompressor` performs 2D decompression. A user should include header `SPERR2D_Decompressor.h` to access this class.
 
 ## Public Methods
-➡️ Use a bitstream that is provided by a raw pointer. The content of this bitstream will be copied to the 
+:arrow_right: Use a bitstream that is provided by a raw pointer. The content of this bitstream will be copied to the 
 internal storage of `SPERR2D_Decompressor`.
 ```C++
 auto use_bitstream(const void* p, size_t len) -> RTNType;
@@ -14,7 +14,7 @@ auto use_bitstream(const void* p, size_t len) -> RTNType;
 
 ***
 
-➡️ Perform the actual decompression work.
+:arrow_right: Perform the actual decompression work.
 ```C++
 auto decompress() -> RTNType;
 ```
@@ -23,7 +23,7 @@ auto decompress() -> RTNType;
 
 ***
 
-➡️ Get the dimension of decompressed 2D slice.
+:arrow_right: Get the dimension of decompressed 2D slice.
 ```C++
 auto get_dims() const -> sperr::dims_type;
 ```
@@ -32,7 +32,7 @@ auto get_dims() const -> sperr::dims_type;
 
 ***
 
-➡️ View the reconstructed 2D slice without making a copy.
+:arrow_right: View the reconstructed 2D slice without making a copy.
 ```C++
 auto view_data() const -> const std::vector<double>&;
 ```
