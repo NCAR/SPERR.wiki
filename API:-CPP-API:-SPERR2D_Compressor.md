@@ -1,6 +1,8 @@
 When using the C++ API of SPERR, class `SPERR2D_Compressor` performs 2D compression. 
 A user should include header `SPERR2D_Compressor.h` to access it.
 
+A utility program, [`compressor_2d`](https://github.com/shaomeng/SPERR/blob/main/utilities/compressor_2d.cpp), demonstrates usage of this class.
+
 ## Public Methods
 :arrow_right: Copy input data from a raw pointer to `SPERR2D_Compressor`'s internal storage.
 ```C++
