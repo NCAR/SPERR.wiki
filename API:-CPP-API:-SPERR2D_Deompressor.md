@@ -1,5 +1,7 @@
 Class `SPERR2D_Decompressor` performs 2D decompression. A user should include header `SPERR2D_Decompressor.h` to access this class.
 
+A CLI program, [`decompressor_2d`](https://github.com/shaomeng/SPERR/blob/main/utilities/decompressor_2d.cpp), demonstrates usage of this class.
+
 ## Public Methods
 :arrow_right: Use a bitstream that is provided by a raw pointer. The content of this bitstream will be copied to the 
 internal storage of `SPERR2D_Decompressor`.
