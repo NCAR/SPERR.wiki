@@ -24,7 +24,7 @@ that have close but not exact chunk dimensions.
 void toggle_conditioning(sperr::Conditioner::settings_type settings);
 ```
 **Input:**
-- `settings`: the pre-conditioning operations to perform.
+- `settings`: the [pre-conditioning operations](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-Custom-Data-Structures#structures-introduced-by-conditionerh) to perform.
 
 ***
 
