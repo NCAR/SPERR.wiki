@@ -2,6 +2,8 @@ C++ class `SPERR3D_OMP_C` is responsible for performing 3D compression for *most
 
 (Each chunk is compressed using a `SPERR3D_Compressor` instance, so `SPERR3D_Compressor` is really an intermediate object that should not be used by users directly.)
 
+A CLI program, [`compressor_3d`](https://github.com/shaomeng/SPERR/blob/main/utilities/compressor_3d.cpp) demonstrates usage of this class. 
+
 ## Public Methods
 :arrow_right: Copy input data from a raw pointer to `SPERR3D_OMP_C`'s internal storage.
 ```C++
