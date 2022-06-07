@@ -2,6 +2,8 @@ C++ object `SPERR3D_OMP_D` is used to decompress a bitstream that is produced by
 
 (Note that each chunk is decompressed using a `SPERR3D_Decompressor` instance, so `SPERR3D_Decompressor` is really an intermediate object that should not be used by users.)
 
+A CLI program, [`decompressor_3d`](https://github.com/shaomeng/SPERR/blob/main/utilities/decompressor_3d.cpp),  demonstrates usage of this class.
+
 ## Public Methods
 
 :arrow_right: Specify to use a bitstream that is produced by `SPERR3D_OMP_C`.
