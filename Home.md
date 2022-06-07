@@ -13,6 +13,7 @@ Then can be accessed from the right-side panel as well.
 
 ## SPERR C++ API
 - [API: C++ API: Naming and Signature of Memory Access Methods](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods)
+- [API: C++ API: Custom Data Structures](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-Custom-Data-Structures)
 - [API: C++ API: SPERR2D_Compressor](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-SPERR2D_Compressor)
 - [API: C++ API: SPERR2D_Deompressor](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-SPERR2D_Deompressor)
 - [API: C++ API: SPERR3D_OMP_C](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-SPERR3D_OMP_C)
