@@ -9,7 +9,6 @@ Then can be accessed from the right-side panel as well.
 
 ## Using SPERR Command Line Utilities:
 - [CLI: Understanding Quantization Level q](https://github.com/shaomeng/SPERR/wiki/CLI:-Understanding-Quantization-Level-q)
-- [CLI: Exploring Compression Parameters Using probe_3d](https://github.com/shaomeng/SPERR/wiki/CLI:-Exploring-Compression-Parameters-Using-probe_3d)
 
 ## SPERR C++ API
 - [API: C++ API: Naming and Signature of Memory Access Methods](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods)
