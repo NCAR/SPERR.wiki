@@ -6,89 +6,83 @@ A CLI program, [`decompressor_3d`](https://github.com/shaomeng/SPERR/blob/main/u
 
 ## Public Methods
 
-:arrow_right: Specify to use a bitstream that is produced by `SPERR3D_OMP_C`.
 
-:warning: This method parses the bitstream header and sets up internal states of `SPERR3D_OMP_D`. However, it does not
-read the actual body of the bitstream.
 ```C++
 auto use_bitstream(const void* ptr, size_t len) -> RTNType;
 ```
+**Description:** Specify to use a bitstream that is produced by `SPERR3D_OMP_C` as input.
+
 **Input:**
 - `ptr`: a raw pointer pointing at the bitstream to decompress.
-- `len`: the length of the incoming bitstream.
+- `len`: the length of the incoming bitstream in bytes..
 
-**Return:**
-- Status of this operation.
+**Return:** Status of this operation.
+
+**Note:** This method parses the bitstream header and sets up internal states of `SPERR3D_OMP_D`. However, it does not
+read the actual body of the bitstream.
 
 ***
 
-:arrow_right: Specify the number of OpenMP threads to use.
 ```C++
 void set_num_threads(size_t n);
 ```
+**Description:** Specify the number of OpenMP threads to use.
+
 **Input:**
-- `n`: The number of OpenMP threads to use for compression.
+- `n`: The number of OpenMP threads to use for compression. If `0` is passed in, it will use the maximum number of threads.
 
 ***
 
-:arrow_right: Perform the actual decompression work.
 ```C++
 auto decompress(const void* ptr) -> RTNType;
 ```
+**Description:** Perform the actual decompression work.
+
 **Input:**
 - `ptr`: A raw pointer pointing to the encoded bitstream, which should be the same bitstream passed in to the method `use_bitstream()`.
 
-**Return:**
-- Status of this operation.
+**Return:** Status of this operation.
 
 ***
 
-:arrow_right: Provide dimension information of the data volume. 
-
-:warning: This information can be known after the `use_bitstream()` function call, i.e., there is no need to perform `decompress()` to retrieve the dimension information.
+ 
 ```C++
 auto get_dims() const -> sperr::dims_type;
 ```
-**Return:**
-- Dimensions of the volume to be decompressed.
+**Description:** Provide dimension information of the decompressed data volume. 
+
+**Return:** Dimensions of the decompressed volume.
+
+**Note:** This information can be known after the `use_bitstream()` function call, i.e., there is no need to perform `decompress()` to retrieve the dimension information.
 
 ***
 
-:arrow_right: Release the ownership of the decompressed data volume which is held internally by `SPERR3D_OMP_D`.
+
 ```C++
 auto release_data() -> std::vector<double>&&;
 ```
-**Return:**
-- A rvalue reference (which represents ownership) of the decompressed volume.
+**Description:** Release the ownership of the decompressed data volume which is held internally by `SPERR3D_OMP_D`.
+
+**Return:** A rvalue reference (which represents ownership) of the decompressed volume.
 
 ***
 
-:arrow_right: Provide a reference to the decompressed data volume which is held internally by `SPERR3D_OMP_D`.
+
 ```C++
 auto view_data() const -> const std::vector<double>&;
 ```
-**Return:**
-- A const reference to the internal decompressed data volume.
+**Description:** Provide a reference to the decompressed data volume which is held internally by `SPERR3D_OMP_D`.
+
+**Return:** A const reference to the internal decompressed data volume.
 
 ***
 
-:arrow_right: Provide a copy of the decompressed data in `float` or `double` format.
+
 ```C++
 template <typename T> auto get_data() const -> std::vector<T>;
 ```
-**Return:**
-- An array that contains the decompressed data volume.
+**Description:** Provide a copy of the decompressed data in `float` or `double` format.
 
-## Fixed-Size Mode Specific Methods
+**Return:** An array that contains the decompressed data volume.
 
-:arrow_right: Specify a bit-per-pixel to decompress using only a portion of the bitstream.
-For example, if the bitstream was produced using a bit-per-pixel value of 8.0 BPP, then you can
-specify to decode using only half of the encoded bits, i.e., 4.0 BPP. This usage is pretty rare though.
-```C++
-auto set_bpp(double bpp) -> RTNType;
-```
-**Input:**
-- `bpp`: the target bit-per-pixel value to use for a partial decompression.
-
-**Return:**
-- Status of this operation.
+***
