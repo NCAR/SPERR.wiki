@@ -78,6 +78,7 @@ Options:
 
 Input Specifications:
   --dims UINT x 3 REQUIRED    Dimensions of the input volume. E.g., `--dims 128 128 128`
+                              (The fastest-varying dimension appears first.)
   -d                          Specify that input data is in double type.
                               Data is treated as float by default.
 
