@@ -8,7 +8,8 @@ Then can be accessed from the right-side panel as well.
 - [SPERR Style Guide](https://github.com/shaomeng/SPERR/wiki/SPERR-Style-Guide)
 
 ## Using SPERR Command Line Utilities:
-- [CLI: Understanding Quantization Level q](https://github.com/shaomeng/SPERR/wiki/CLI:-Understanding-Quantization-Level-q)
+- [CLI: Understanding Quantization Level `q`](https://github.com/shaomeng/SPERR/wiki/CLI:-Understanding-Quantization-Level-q)
+- [CLI: Compression and Decompression Utilities](https://github.com/shaomeng/SPERR/wiki/CLI:-Compression-And-Decompression-Utilities)
 
 ## SPERR C++ API
 - [API: C++ API: Naming and Signature of Memory Access Methods](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods)
