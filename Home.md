@@ -19,6 +19,7 @@ Then can be accessed from the right-side panel as well.
 - [API: C++ API: SPERR3D_OMP_D](https://github.com/shaomeng/SPERR/wiki/API:-CPP-API:-SPERR3D_OMP_D)
 
 ## SPERR C API
-- [API: C API: Fixed Size Compression And Decompression](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Fixed-Size-Compression-And-Decompression)
+- [API: C API: Compilation and Linkage](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Compilation-And-Linking)
 - [API: C API: Memory Management Of SPERR Output](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
+- [API: C API: Compression And Decompression](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Compression-and-Decompression)
 - [API: C API: Miscellaneous Functions](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Miscellaneous-Functions)
