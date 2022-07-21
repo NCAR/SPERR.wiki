@@ -2,7 +2,6 @@
 This function parses the header (the first dozen or so) bytes of a SPERR bitstream and reports information contained in it.
 The specific types of information reported are listed in the function signature section.
 
-### Function Signature
 ```C
 void sperr_parse_header(
     const void* ptr,        /* Input: the bitstream to parse */
@@ -13,4 +12,17 @@ void sperr_parse_header(
     uint32_t* dim_x,        /* Output: X dimension */
     uint32_t* dim_y,        /* Output: Y dimension */
     uint32_t* dim_z);       /* Output: Z dimension (undefined value for 2D slices) */
+```
+
+## Decompression With a User-Provided Memory Space
+In case the dimension of the decompressed slice or volume is already known, one can pre-allocate an appropriate memory buffer and pass it to
+SPERR for decompression. In this case, SPERR will not perform any memory management task.
+
+```C
+int sperr_decomp_user_mem(
+    const void* src,      /* Input: buffer that contains a compressed bitstream */
+    size_t src_len,       /* Input: length of the input bitstream in byte */
+    int32_t output_float, /* Input: output data type: 1 == float, 0 == double */
+    size_t nthreads,      /* Input: number of OMP threads to use. 0 means using all threads. */
+    void* dst);           /* Output: decompressed slice or volume in memory allocated by caller */
 ```
