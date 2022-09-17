@@ -6,8 +6,8 @@ the configuration and build steps look like
 ```bash
 cmake /path/to/the/source/directory
 make -j 4
-ctest --test-dir test_scripts/ # run a set of unit tests
-make install                   # install static or dynamic libraries
+ctest .        # run a set of unit tests
+make install   # install static or dynamic libraries
 ```
 The build system also benefits from an internet access, as CMake needs to download and build a few _optional_ dependencies:
 - [Google Test](https://github.com/google/googletest) to compile the unit tests, 
