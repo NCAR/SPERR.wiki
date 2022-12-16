@@ -7,8 +7,9 @@ Then can be accessed from the right-side panel as well.
 - [[Build SPERR From Source | Build-SPERR-From-Source]]
 - [[SPERR Style Guide | SPERR-Style-Guide]]
 
-## Using SPERR Command Line Utilities:
+## Using SPERR Command Line Utilities And More
 - [[CLI: Compression and Decompression Utilities | CLI:-Compression-And-Decompression-Utilities]]
+- [[Containerized SPERR: Docker | Containerized-SPERR:-Docker]]
 
 ## SPERR C++ API
 - [[API: C++ API: Naming and Signature of Memory Access Methods | API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods]]
