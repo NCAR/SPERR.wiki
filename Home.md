@@ -6,6 +6,7 @@ Then can be accessed from the right-side panel as well.
 ## Build And Contribute To The Project 
 - [[Build SPERR From Source | Build-SPERR-From-Source]]
 - [[SPERR Style Guide | SPERR-Style-Guide]]
+- [Custom Filters for Pre/Post-Processing](https://github.com/NCAR/SPERR/tree/main/custom_filter#readme)
 
 ## Using SPERR Command Line Utilities And More
 - [[CLI: Compression and Decompression Utilities | CLI:-Compression-And-Decompression-Utilities]]
