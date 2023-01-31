@@ -27,12 +27,13 @@ Input Specifications:
 
 
 Output Specifications:
-  -o TEXT                     Output filename
+  --out_bitstream TEXT        Output compressed bitstream
+  --out_decomp_f TEXT         Output decompressed volume in single precision
+  --out_decomp_d TEXT         Output decompressed volume in double precision
   --show_stats                Show statistics measuring the compression quality.
 
 
 Compression Specifications (must choose one and only one):
-  --qz INT                    Quantization level (can be negative) to reach.
   --bpp FLOAT                 Target bit-per-pixel to achieve.
   --pwe FLOAT                 Maximum point-wise error tolerance.
   --psnr FLOAT                Target PSNR to achieve.
@@ -84,18 +85,19 @@ Input Specifications:
 
 
 Output Specifications:
-  -o TEXT                     Output filename
+  --out_bitstream TEXT        Output compressed bitstream
+  --out_decomp_f TEXT         Output decompressed volume in single precision
+  --out_decomp_d TEXT         Output decompressed volume in double precision
   --show_stats                Show statistics measuring the compression quality.
 
 
 Execution Specifications:
   --chunks UINT x 3           Dimensions of the preferred chunk size. Default: 256 256 256
-                              (Volume dims don't need to be divisible of these chunk dims.
+                              (Volume dims don't need to be divisible of these chunk dims.)
   --omp UINT                  Number of OpenMP threads to use.
 
 
 Compression Specifications (must choose one and only one):
-  --qz INT                    Quantization level (can be negative) to reach.
   --bpp FLOAT                 Target bit-per-pixel to achieve.
   --pwe FLOAT                 Maximum point-wise error tolerance.
   --psnr FLOAT                Target PSNR to achieve.
