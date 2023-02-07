@@ -9,7 +9,8 @@ make -j 4
 ctest .        # run a set of unit tests
 make install   # install static or dynamic libraries
 ```
-The build system also benefits from an internet access, as CMake needs to download and build a few _optional_ dependencies:
+The build system also benefits from an internet access, as CMake needs to download and build a few _optional_ dependencies as listed below.
+Note that the user does *not* need to build these dependencies manually; CMake handles it. 
 - [Google Test](https://github.com/google/googletest) to compile the unit tests, 
 - [CLI11](https://github.com/CLIUtils/CLI11) to parse command line options, and 
 - [ZSTD](https://facebook.github.io/zstd/) to provide an extra layer of compression.
