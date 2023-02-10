@@ -9,7 +9,8 @@ Then can be accessed from the right-side panel as well.
 - [Custom Filters for Pre/Post-Processing](https://github.com/NCAR/SPERR/tree/main/custom_filter#readme)
 
 ## Using SPERR Command Line Utilities And More
-- [[CLI: Compression and Decompression Utilities | CLI:-Compression-And-Decompression-Utilities]]
+- [[CLI: 3D Compression and Decompression | CLI:-3D-Compression-and-Decompression-Utilities]]
+- [[CLI: 2D Compression and Decompression | CLI:-2D-Compression-and-Decompression-Utilities]]
 - [Containerized SPERR: Docker](https://github.com/NCAR/SPERR/tree/main/docker#readme)
 
 ## SPERR C++ API
