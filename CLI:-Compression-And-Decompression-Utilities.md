@@ -28,8 +28,8 @@ Input Specifications:
 
 Output Specifications:
   --out_bitstream TEXT        Output compressed bitstream
-  --out_decomp_f TEXT         Output decompressed volume in single precision
-  --out_decomp_d TEXT         Output decompressed volume in double precision
+  --out_decomp_f TEXT         Output decompressed slice in single precision
+  --out_decomp_d TEXT         Output decompressed slice in double precision
   --show_stats                Show statistics measuring the compression quality.
 
 
