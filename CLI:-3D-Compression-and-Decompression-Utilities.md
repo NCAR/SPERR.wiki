@@ -1,11 +1,11 @@
 ## 3D Compression
 
 CLI utility `compressor_3d` takes in a raw 3D volume in single- or double-precision floating point format, performs SPERR compression, and outputs the compact bitstream.
-It also can output the compressed and then decompressed data volume for evaluation purposes.
+It can also output the compressed and then decompressed data volume for evaluation purposes.
 Finally, it can calculate statistics (PSNR, L-Infty, and [Accuracy Gain](https://dl.acm.org/doi/abs/10.1007/978-3-031-09779-9_5)) 
 measuring the compression quality.
 
-The best place to check usage of this utility is its help message, i.e., the output of `./bin/compressor_3d -h`:
+The best place to check out usage of this utility is its help message, i.e., the output of `./bin/compressor_3d -h`:
 ```
 Usage: ./bin/compressor_3d [OPTIONS] filename
 
@@ -44,7 +44,7 @@ Compression Specifications (must choose one and only one):
 
 ## 3D Decompression
 
-CLI utility `decompressor_3d` takes in a bitstream produced by `compressor_3d` and reconstructs a raw 3D volume in single- or double-precision floating point format. Again, the best place to check usage of this utility is its help message, i.e., the output of `./bin/decompressor_3d -h`:
+CLI utility `decompressor_3d` takes in a bitstream produced by `compressor_3d` and reconstructs a raw 3D volume in single- or double-precision floating point format. Again, the best place to check out usage of this utility is its help message, i.e., the output of `./bin/decompressor_3d -h`:
 
 ```
 Usage: ./bin/decompressor_3d [OPTIONS] input_filename
