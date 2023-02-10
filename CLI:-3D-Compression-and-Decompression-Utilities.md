@@ -5,7 +5,16 @@ It can also output the compressed and then decompressed data volume for evaluati
 Finally, it can calculate statistics (PSNR, L-Infty, and [Accuracy Gain](https://dl.acm.org/doi/abs/10.1007/978-3-031-09779-9_5)) 
 measuring the compression quality.
 
-The best place to check out usage of this utility is its help message, i.e., the output of `./bin/compressor_3d -h`:
+As an example, the following command compresses the viscosity field from [Miranda](https://sdrbench.github.io/) specifying the point-wise error (PWE) tolerance as `1e-7`, and outputs a compressed bitstream (`viscosity.stream`) and a decompressed volume (`viscosity.decomp`):
+```
+shaomeng@nevada:build$ ./bin/compressor_3d -d --dims 384 384 256 --pwe 1e-7 --out_bitstream viscosity.stream --out_decomp_d viscosity.decomp --show_stats /home/shaomeng/Miranda/viscocity.d64 
+Average BPP = 2.76562, PSNR = 161.024dB, L-Infty = 9.99999e-08, Accuracy Gain = 18.2697
+Input data range = 2.62e+00 (-1.68e+00, 9.45e-01).
+There were 362561 outliers, percentage of total data points = 0.96%.
+Correcting them takes bpp = 9.33, percentage of total storage = 3.24%.
+```
+
+Finally, the best place to check out usage of this utility is its help message, i.e., the output of `./bin/compressor_3d -h`:
 ```
 Usage: ./bin/compressor_3d [OPTIONS] filename
 
