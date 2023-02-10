@@ -17,13 +17,3 @@ SPERR uses a few custom data Structures to simplify the codebase. This page expl
 4. `sperr::RTNType`
    - Definition: `enum class RTNType{}`
    - Purpose: stores a collection of possible return values with meaningful names.
-
-## Structures Introduced By `Conditioner.h`
-
-1. `sperr::Conditioner::settings_type`
-   - Definition: `std::array<bool, 4>`
-   - Purpose: stores conditioning operations to apply or have already applied.
-     - `settings[0]` toggles the on/off of operation "subtract mean." **Default:** ON
-     - `settings[1]` toggles the on/off of operation "divide by rms." **Default:** OFF
-     - `settings[2]` and `settings[3]` are not used right now.
-   - Note: Most users won't need to change the default values. 
