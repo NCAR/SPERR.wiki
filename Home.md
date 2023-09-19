@@ -13,7 +13,6 @@ This wiki discusses a few topics that can be loosely grouped as follows.
 ## SPERR C++ API
 - [[API: C++ API: Naming and Signature of Memory Access Methods | API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods]]
 - [[API: C++ API: SPERR2D_Compressor | API:-CPP-API:-SPERR2D_Compressor]]
-- [[API: C++ API: SPERR2D_Deompressor | API:-CPP-API:-SPERR2D_Deompressor]]
 - [[API: C++ API: SPERR3D_OMP_C | API:-CPP-API:-SPERR3D_OMP_C]]
 - [[API: C++ API: SPERR3D_OMP_D | API:-CPP-API:-SPERR3D_OMP_D]]
 
