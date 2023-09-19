@@ -5,7 +5,6 @@ This wiki discusses a few topics that can be loosely grouped as follows.
 ## Build And Contribute To The Project 
 - [[Build SPERR From Source | Build-SPERR-From-Source]]
 - [[SPERR Style Guide | SPERR-Style-Guide]]
-- [Custom Filters for Pre/Post-Processing](https://github.com/NCAR/SPERR/tree/main/custom_filter#readme)
 
 ## Using SPERR Command Line Utilities And More
 - [[CLI: 3D Compression and Decompression | CLI:-3D-Compression-and-Decompression-Utilities]]
