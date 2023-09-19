@@ -6,9 +6,8 @@ This wiki discusses a few topics that can be loosely grouped as follows.
 - [[Build SPERR From Source | Build-SPERR-From-Source]]
 - [[SPERR Style Guide | SPERR-Style-Guide]]
 
-## Using SPERR Command Line Utilities And More
-- [[CLI: 3D Compression and Decompression | CLI:-3D-Compression-and-Decompression-Utilities]]
-- [[CLI: 2D Compression and Decompression | CLI:-2D-Compression-and-Decompression-Utilities]]
+## Using SPERR Command Line Utilities
+- [[CLI: 3D and 2D Compression and Decompression | CLI:-3D-and-2D-Compression-and-Decompression-Utilities]]
 - [Containerized SPERR: Docker](https://github.com/NCAR/SPERR/tree/main/docker#readme)
 
 ## SPERR C++ API
