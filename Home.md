@@ -6,7 +6,7 @@ This wiki discusses a few topics that can be loosely grouped as follows.
 - [[Build SPERR From Source | Build-SPERR-From-Source]]
 - [[SPERR Style Guide | SPERR-Style-Guide]]
 
-## Using SPERR Command Line Utilities
+## Use SPERR Command Line Utilities
 - [[CLI: 3D and 2D Compression and Decompression | CLI:-3D-and-2D-Compression-and-Decompression-Utilities]]
 - [[CLI: Truncate a SPERR Bitstream | CLI:-Truncate-a-SPERR-Bitstream]]
 - [Containerized SPERR: Docker](https://github.com/NCAR/SPERR/tree/main/docker#readme)
