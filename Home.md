@@ -19,4 +19,4 @@ This wiki discusses a few topics that can be loosely grouped as follows.
 ## SPERR C API
 - [[API: C API: Compilation and Linkage | API:-C-API:-Compilation-And-Linking]]
 - [[API: C API: Memory Management Of SPERR Output | API:-C-API:-Memory-Management-Of-SPERR-Output]]
-- [[API: C API: Compression And Decompression | API:-C-API:-Compression-and-Decompression]]
+- [[API: C API: Functions | API:-C-API:-Functions]]
