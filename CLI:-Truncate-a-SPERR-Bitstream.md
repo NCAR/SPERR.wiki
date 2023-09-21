@@ -30,3 +30,5 @@ Input settings:
   --orig64 TEXT               Original raw data in 64-bit precision to calculate compression
                               quality using the truncated bitstream.
 ```
+
+Note: `sperr3d_trunc` can only truncate a 3D SPERR bitstream.
