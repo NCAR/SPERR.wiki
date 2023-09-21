@@ -43,4 +43,4 @@ demonstrates the usage of 3D compression and decompression.
 ## Truncate an existing 3D SPERR bitstream for progressive access
 
 A 3D SPERR bitstream can be simply truncated to take less space and still valid for decompression, only at a lower quality.
-Function [`sperr_trunc_3d()`](https://github.com/NCAR/SPERR/blob/main/include/SPERR_C_API.h#L121) performs this task. 
+Function [`sperr_trunc_3d()`](https://github.com/NCAR/SPERR/blob/main/include/SPERR_C_API.h#L128) performs this task. 
