@@ -14,6 +14,7 @@ This wiki discusses a few topics that can be loosely grouped as follows.
 ## SPERR C++ API
 - [[API: C++ API: Naming and Signature of Memory Access Methods | API:-CPP-API:-Naming-and-Signature-of-Memory-Access-Methods]]
 - [[API: C++ API: SPERR 3D and 2D (De)compression | API:-CPP-API:-SPERR-Compression-and-Decompression]]
+- [[API: C++ API: Progressive Access a Bitstream | API:-C---API:-Progressive-Access-a-Bitstream]]
 
 ## SPERR C API
 - [[API: C API: Compilation and Linkage | API:-C-API:-Compilation-And-Linking]]
