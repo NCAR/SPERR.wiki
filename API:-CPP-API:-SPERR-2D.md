@@ -1,1 +1,0 @@
-The C++ class [`SPECK2D_FLT`](https://github.com/NCAR/SPERR/blob/main/include/SPECK2D_FLT.h) is responsible for 2D SPERR compression and decompression. The [source file for `sperr2d`](https://github.com/NCAR/SPERR/blob/main/utilities/sperr2d.cpp) is the best place to see its usage.
