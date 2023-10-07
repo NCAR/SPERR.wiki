@@ -11,6 +11,6 @@ This is a 3-step process:
 2. When compiling your project, you should include header `SPERR_C_API.h` which provides a set of C functions.
 3. Finally, your project should be dynamically linked against `libSPERR.so` (or `libSPERR.dylib`) to make use of SPERR compression.
 
-This example [Makefile](https://github.com/shaomeng/SPERR/blob/main/examples/C_API/Makefile) demonstrates this usage.
+This example [Makefile](https://github.com/NCAR/SPERR/blob/main/examples/C_API/Makefile) demonstrates this usage.
 
 
