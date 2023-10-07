@@ -19,9 +19,9 @@ A pair of functions provide support for fixed-size compression in 2D:
 Each of his pair of functions takes a relatively long list of parameters, and the best place to look up their meanings
 is the [C header](https://github.com/NCAR/SPERR/blob/main/include/SPERR_C_API.h). 
 
-Note that [this page](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
+Note that [this page](https://github.com/NCAR/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
 documents the memory model of SPERR output, and 
-this [example code](https://github.com/shaomeng/SPERR/blob/main/examples/C_API/2d.c)
+this [example code](https://github.com/NCAR/SPERR/blob/main/examples/C_API/2d.c)
 demonstrates the usage of 2D compression and decompression.
 
 
@@ -35,9 +35,9 @@ Each of his pair of functions takes a relatively long list of parameters, and th
 is the [C header](https://github.com/NCAR/SPERR/blob/main/include/SPERR_C_API.h).
 
 
-Note that [this page](https://github.com/shaomeng/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
+Note that [this page](https://github.com/NCAR/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
 documents the memory model of SPERR output, and 
-this [example code](https://github.com/shaomeng/SPERR/blob/main/examples/C_API/3d.c)
+this [example code](https://github.com/NCAR/SPERR/blob/main/examples/C_API/3d.c)
 demonstrates the usage of 3D compression and decompression.
 
 ## Truncate an existing 3D SPERR bitstream for progressive access
