@@ -19,9 +19,7 @@ A pair of functions provide support for fixed-size compression in 2D:
 Each of his pair of functions takes a relatively long list of parameters, and the best place to look up their meanings
 is the [C header](https://github.com/NCAR/SPERR/blob/main/include/SPERR_C_API.h). 
 
-Note that [this page](https://github.com/NCAR/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
-documents the memory model of SPERR output, and 
-this [example code](https://github.com/NCAR/SPERR/blob/main/examples/C_API/2d.c)
+This [example code](https://github.com/NCAR/SPERR/blob/main/examples/C_API/2d.c)
 demonstrates the usage of 2D compression and decompression.
 
 
@@ -35,12 +33,20 @@ Each of his pair of functions takes a relatively long list of parameters, and th
 is the [C header](https://github.com/NCAR/SPERR/blob/main/include/SPERR_C_API.h).
 
 
-Note that [this page](https://github.com/NCAR/SPERR/wiki/API:-C-API:-Memory-Management-Of-SPERR-Output)
-documents the memory model of SPERR output, and 
-this [example code](https://github.com/NCAR/SPERR/blob/main/examples/C_API/3d.c)
+This [example code](https://github.com/NCAR/SPERR/blob/main/examples/C_API/3d.c)
 demonstrates the usage of 3D compression and decompression.
+
+## Parse header
+
+All bitstreams produced by `sperr_comp_3d()` contain a header. All bitstreams produced by `sperr_comp_2d()` with the `out_inc_header`
+option on contain a header too. These headers are mainly used to keep the data dimensions, along with a few other pieces of information.
+-  `sperr_parse_header()` can be used to parse these headers and extract relevant information.
+
 
 ## Truncate an existing 3D SPERR bitstream for progressive access
 
 A 3D SPERR bitstream can be simply truncated to take less space and still valid for decompression, only at a lower quality.
-Function [`sperr_trunc_3d()`](https://github.com/NCAR/SPERR/blob/main/include/SPERR_C_API.h#L151-L156) performs this task. 
+This fashion of data access, namely *progressive access*, can be used for quick data sharing or transmission.
+Because a 3D volume is often divided into chunks and each chunk is compressed individually, the truncation operation needs
+to be applied on each chunk individually too.
+- `sperr_trunc_3d()` correctly truncates bitstreams from each chunk and concatenates them together as a smaller bitstream to be returned.
