@@ -8,7 +8,7 @@ This wiki discusses a few topics that can be loosely grouped as follows.
 
 ## Use SPERR Command Line Utilities
 - [[CLI: 3D and 2D Compression and Decompression | CLI:-3D-and-2D-Compression-and-Decompression-Utilities]]
-- [[CLI: Truncate a SPERR Bitstream | CLI:-Truncate-a-SPERR-Bitstream]]
+- [[CLI: Truncate a SPERR Bitstream | CLI:-Flexible-Rate-Decoding-by-Truncating-a-SPERR-Bitstream]]
 - [Containerized SPERR: Docker](https://github.com/NCAR/SPERR/tree/main/docker#readme)
 
 ## SPERR C++ API
