@@ -32,9 +32,11 @@ Input properties (for compression):
 
 
 Output settings:
-  --o_bitstream TEXT          Output compressed bitstream.
-  --o_decomp_f32 TEXT         Output decompressed volume in f32 precision.
-  --o_decomp_f64 TEXT         Output decompressed volume in f64 precision.
+  --bitstream TEXT            Output compressed bitstream.
+  --decomp_f TEXT             Output decompressed volume in f32 precision.
+  --decomp_d TEXT             Output decompressed volume in f64 precision.
+  --decomp_lowres_f TEXT      Output lower resolutions of the decompressed volume in f32 precision.
+  --decomp_lowres_d TEXT      Output lower resolutions of the decompressed volume in f64 precision.
   --print_stats Needs: -c     Print statistics measuring the compression quality.
 
 
@@ -74,9 +76,11 @@ Input properties:
 
 
 Output settings:
-  --o_bitstream TEXT          Output compressed bitstream.
-  --o_decomp_f TEXT           Output decompressed slice in f32 precision.
-  --o_decomp_d TEXT           Output decompressed slice in f64 precision.
+  --bitstream TEXT            Output compressed bitstream.
+  --decomp_f TEXT             Output decompressed slice in f32 precision.
+  --decomp_d TEXT             Output decompressed slice in f64 precision.
+  --decomp_lowres_f TEXT      Output lower resolutions of the decompressed slice in f32 precision.
+  --decomp_lowres_d TEXT      Output lower resolutions of the decompressed slice in f64 precision.
   --print_stats Needs: -c     Show statistics measuring the compression quality.
 
 
